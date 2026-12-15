@@ -7,7 +7,7 @@
 ---
 
 ## 🚀 About Me
-- 🎓 Third-Year B.E. Student in **Artificial Intelligence & Data Science**
+- 🎓 Final -Year B.E. Student in **Artificial Intelligence & Data Science**
 - 🏫 D.Y. Patil College of Engineering, Pune  
 - 🤖 Passionate about **Machine Learning, Data Science & Analytics**
 - 📊 Love working with data to uncover patterns & build intelligent systems  
